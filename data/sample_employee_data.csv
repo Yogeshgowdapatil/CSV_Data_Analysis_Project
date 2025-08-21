@@ -1,0 +1,1001 @@
+age,income,education_years,experience_years,satisfaction_score,department,city,performance_rating
+40,73106,12,0,5.7,Engineering,San Francisco,Good
+33,57659,14,5,7.0,HR,Chicago,Average
+42,37414,12,8,7.0,Finance,Chicago,Average
+53,26279,13,21,7.7,HR,New York,Excellent
+32,51488,12,10,4.9,Sales,Seattle,Excellent
+32,44211,15,2,7.9,Finance,Boston,Below Average
+53,56817,14,13,2.9,HR,San Francisco,Good
+44,49890,12,1,6.1,Sales,New York,Average
+29,61376,16,7,6.3,HR,Chicago,Average
+41,27788,17,7,7.9,HR,Seattle,Average
+29,70171,12,7,7.0,Finance,Seattle,Excellent
+29,40086,12,7,4.9,Sales,New York,Average
+37,102501,12,2,5.5,Engineering,Boston,Average
+22,25729,12,0,7.3,Marketing,Chicago,Good
+22,86507,16,0,6.9,Finance,New York,Good
+28,40092,13,6,6.1,Sales,Boston,Good
+22,26220,13,0,6.3,HR,Seattle,Excellent
+38,28511,12,0,8.0,Sales,San Francisco,Good
+24,30940,16,2,6.2,Marketing,Chicago,Good
+22,44895,12,0,6.9,Marketing,Chicago,Good
+52,47165,14,17,10.0,Engineering,Boston,Good
+32,27259,15,7,4.9,Engineering,New York,Good
+35,35875,18,8,4.2,Marketing,Seattle,Average
+22,105993,12,0,8.2,Finance,Boston,Below Average
+28,86143,12,0,6.0,Finance,San Francisco,Excellent
+36,45168,15,8,6.5,HR,San Francisco,Good
+22,37012,19,0,5.8,Engineering,San Francisco,Excellent
+39,38561,18,13,6.6,HR,Boston,Average
+27,49353,15,5,9.4,Engineering,Seattle,Average
+31,21776,13,9,8.2,Marketing,Chicago,Below Average
+27,31930,16,0,8.3,Finance,New York,Good
+57,15767,12,6,4.9,Finance,Chicago,Below Average
+34,44338,15,12,5.3,Marketing,Seattle,Excellent
+22,50191,16,0,2.7,HR,Chicago,Average
+44,28521,17,10,5.8,HR,Boston,Excellent
+22,79777,20,0,8.4,Sales,San Francisco,Average
+37,19675,15,8,7.8,Engineering,Seattle,Good
+22,17462,12,0,6.7,HR,Seattle,Average
+22,40628,14,0,7.0,Marketing,Chicago,Average
+37,61300,12,9,6.0,HR,Boston,Excellent
+43,84285,12,14,7.3,Finance,Chicago,Excellent
+37,28869,13,11,8.1,Engineering,Chicago,Average
+33,62276,12,6,4.6,Sales,Seattle,Good
+31,35622,14,9,7.4,Engineering,Chicago,Excellent
+22,33312,12,0,8.4,Finance,San Francisco,Good
+26,56490,17,0,6.4,Finance,Chicago,Good
+29,50320,14,7,8.1,Finance,San Francisco,Excellent
+47,16511,14,8,10.0,Finance,Seattle,Good
+39,75983,13,13,6.8,Marketing,Boston,Excellent
+22,72406,14,0,7.6,Sales,San Francisco,Good
+38,26561,16,2,5.9,Finance,Boston,Average
+30,44262,12,6,7.3,Finance,Boston,Below Average
+26,46491,12,4,7.7,HR,San Francisco,Average
+42,41371,13,5,7.3,Sales,Seattle,Excellent
+47,27580,12,20,5.5,Engineering,New York,Below Average
+46,25956,12,5,7.3,Sales,Boston,Good
+24,35854,13,2,9.2,Sales,Boston,Excellent
+31,65275,17,9,7.7,Sales,Seattle,Below Average
+38,47657,15,3,8.4,Finance,Seattle,Average
+46,30172,15,8,6.6,Finance,Chicago,Average
+29,53415,17,7,8.1,Marketing,Seattle,Average
+32,8740,14,8,7.4,Engineering,Boston,Good
+22,64497,15,0,5.6,HR,San Francisco,Good
+22,15216,14,0,7.5,Sales,New York,Average
+44,30296,15,1,5.5,Engineering,Chicago,Good
+51,20747,12,12,6.1,Engineering,San Francisco,Good
+34,19008,12,12,7.3,Marketing,New York,Average
+47,64887,14,10,7.4,HR,New York,Average
+39,28742,18,11,5.2,Sales,New York,Good
+27,43185,17,5,8.6,HR,San Francisco,Average
+39,35473,17,2,7.9,Marketing,Chicago,Average
+53,46097,18,20,5.9,Finance,Chicago,Average
+34,37737,14,11,4.7,Engineering,New York,Good
+53,19120,15,20,6.8,Sales,San Francisco,Good
+22,59762,12,0,6.3,Finance,New York,Good
+44,28370,13,21,7.2,Marketing,Seattle,Excellent
+36,16675,16,14,6.5,HR,Chicago,Good
+31,29317,18,9,4.0,Engineering,Boston,Good
+36,76909,14,11,6.4,Sales,New York,Good
+22,55554,13,0,6.5,Finance,Seattle,Below Average
+32,30505,14,10,8.0,Finance,Chicago,Excellent
+39,30496,16,11,6.0,Engineering,San Francisco,Average
+52,30920,12,0,9.5,HR,Chicago,Average
+28,102577,12,3,4.1,Marketing,San Francisco,Excellent
+25,43957,12,3,9.0,HR,San Francisco,Below Average
+28,45027,12,6,6.7,HR,New York,Good
+45,60787,12,10,8.3,HR,New York,Good
+38,40920,14,16,7.1,Engineering,Chicago,Average
+28,31903,13,0,8.7,Engineering,Seattle,Good
+41,32919,18,11,6.4,Marketing,Chicago,Average
+36,35038,15,0,5.4,HR,Boston,Excellent
+46,35645,15,15,9.1,Engineering,San Francisco,Average
+26,52251,16,4,6.8,Marketing,San Francisco,Good
+31,37271,12,9,7.3,Marketing,New York,Average
+30,52382,17,5,8.9,HR,Seattle,Good
+22,34879,14,0,5.5,Sales,New York,Average
+38,37771,16,16,7.9,HR,Boston,Average
+38,13371,12,14,6.1,Sales,Chicago,Good
+35,57420,12,9,6.8,Marketing,Chicago,Average
+32,43184,16,10,7.1,Engineering,Seattle,Good
+22,59814,15,0,4.7,Finance,New York,Average
+29,8534,12,7,5.8,Marketing,New York,Good
+30,103175,12,8,9.0,Engineering,Boston,Average
+25,33867,17,3,8.3,Marketing,Chicago,Average
+33,63202,12,6,6.9,HR,New York,Good
+39,21591,19,12,7.4,Sales,Seattle,Good
+57,49334,12,2,6.6,Marketing,Chicago,Good
+37,21445,16,13,9.0,Engineering,Boston,Average
+38,26585,13,13,6.7,HR,Seattle,Good
+34,94562,16,0,7.3,Finance,San Francisco,Good
+22,33013,12,0,8.7,HR,Boston,Average
+34,40486,14,8,5.8,Sales,Seattle,Good
+35,56108,14,8,9.3,HR,New York,Average
+64,46529,12,3,4.7,Finance,San Francisco,Good
+32,39152,16,10,9.4,Engineering,Boston,Excellent
+38,43585,12,12,6.4,Marketing,New York,Average
+34,120777,13,9,6.6,Sales,San Francisco,Excellent
+22,35284,12,0,4.2,Finance,Chicago,Good
+48,40156,12,16,6.3,Sales,New York,Average
+44,61409,13,20,5.4,HR,Seattle,Good
+44,63118,20,7,6.1,Sales,Boston,Below Average
+24,65743,16,2,6.8,Finance,San Francisco,Below Average
+51,49979,14,13,8.4,Marketing,New York,Good
+22,20506,13,0,7.3,Marketing,Chicago,Excellent
+42,82183,14,9,7.5,Sales,Boston,Average
+61,20472,16,14,5.4,Engineering,Boston,Good
+23,42248,12,0,5.7,Sales,New York,Excellent
+28,24905,17,6,9.7,HR,Chicago,Average
+36,35169,16,10,5.9,Marketing,San Francisco,Excellent
+28,42803,16,6,9.5,Marketing,New York,Average
+22,42645,15,0,6.6,Marketing,San Francisco,Excellent
+35,44844,14,10,7.0,Engineering,Boston,Excellent
+22,81377,16,0,8.6,Engineering,San Francisco,Excellent
+40,45559,16,18,8.9,Finance,Chicago,Below Average
+23,32142,13,1,6.8,Sales,Seattle,Average
+53,58808,12,13,6.4,Sales,Chicago,Average
+25,65823,14,3,6.9,HR,San Francisco,Good
+31,19657,19,4,7.5,Marketing,New York,Good
+44,48957,12,13,8.3,Engineering,Boston,Good
+22,51564,12,0,7.0,HR,Seattle,Good
+37,31295,14,15,7.9,HR,New York,Good
+50,72247,14,0,9.5,Engineering,New York,Average
+22,33690,15,0,7.6,Sales,Chicago,Good
+37,38668,15,6,7.5,Marketing,San Francisco,Below Average
+38,33305,13,13,4.7,Sales,Chicago,Excellent
+44,36599,18,13,3.1,HR,San Francisco,Below Average
+22,20991,12,0,7.6,Marketing,Chicago,Excellent
+22,17676,12,0,6.9,Finance,New York,Good
+41,80599,14,9,6.2,HR,Boston,Good
+38,23778,12,5,7.4,Sales,San Francisco,Good
+38,22121,13,15,6.9,Sales,Seattle,Good
+39,12373,19,8,8.7,Sales,Seattle,Good
+26,26384,14,0,7.1,Engineering,New York,Good
+37,18740,15,8,5.9,HR,Chicago,Average
+38,82537,12,4,8.5,Marketing,Chicago,Average
+26,60168,12,0,6.7,Sales,New York,Average
+57,25743,13,3,7.8,Sales,Seattle,Good
+40,111995,13,11,6.3,Engineering,Seattle,Average
+22,59330,18,0,6.0,Marketing,Chicago,Good
+42,30871,16,12,7.1,HR,San Francisco,Good
+23,10407,12,1,7.0,Finance,Boston,Good
+44,114173,15,13,7.7,Engineering,San Francisco,Good
+48,18128,15,7,6.6,HR,Seattle,Excellent
+25,15951,17,3,4.2,Finance,San Francisco,Good
+46,60553,19,3,6.4,Sales,Boston,Excellent
+39,122992,12,0,8.2,Sales,San Francisco,Average
+44,72557,12,8,6.6,Marketing,San Francisco,Average
+57,48144,12,11,6.6,Finance,San Francisco,Below Average
+32,48892,13,9,8.5,Sales,San Francisco,Average
+25,55642,15,3,5.9,Sales,New York,Excellent
+24,53075,17,2,4.7,Marketing,Seattle,Average
+25,41797,14,3,6.8,HR,Boston,Average
+34,38257,13,2,6.3,Sales,Seattle,Good
+39,35196,14,15,5.6,Engineering,New York,Good
+38,24909,12,4,6.7,Engineering,New York,Below Average
+44,31560,20,5,7.7,HR,New York,Good
+35,15576,12,1,7.0,Finance,New York,Below Average
+52,34573,15,7,7.5,Marketing,San Francisco,Excellent
+31,22152,20,9,9.7,Engineering,Seattle,Excellent
+65,20914,14,13,6.5,Engineering,Chicago,Good
+42,39733,13,16,7.4,HR,Boston,Good
+24,72838,13,2,6.2,Finance,New York,Average
+22,57478,13,0,5.7,Finance,Seattle,Below Average
+40,16560,18,8,6.1,HR,New York,Good
+32,22140,12,5,6.3,Engineering,New York,Excellent
+43,58127,19,18,7.5,Marketing,New York,Average
+40,22220,12,3,10.0,Engineering,New York,Average
+34,32457,13,12,5.9,Finance,New York,Excellent
+24,47811,13,2,6.4,Engineering,Boston,Good
+22,22377,16,0,6.9,Marketing,Seattle,Average
+29,38280,12,7,7.6,Sales,New York,Average
+45,18638,15,14,7.4,Engineering,New York,Good
+37,26884,20,15,8.9,HR,New York,Good
+22,42611,12,0,3.4,Sales,New York,Below Average
+37,16374,15,1,3.4,HR,San Francisco,Average
+39,45262,12,0,6.3,HR,San Francisco,Good
+24,35960,15,2,8.6,HR,Chicago,Good
+36,47870,14,0,4.7,Engineering,New York,Average
+35,40617,12,8,2.5,Finance,Chicago,Good
+22,71830,15,0,7.9,Sales,Boston,Excellent
+39,38661,19,11,7.4,Marketing,Chicago,Good
+41,29298,13,13,5.4,Finance,Seattle,Good
+47,38605,16,11,5.5,Engineering,San Francisco,Average
+47,47650,12,18,5.5,HR,San Francisco,Excellent
+22,37213,12,0,7.2,Marketing,New York,Average
+23,37060,15,1,6.1,Sales,New York,Good
+41,25565,18,5,7.7,Finance,Boston,Excellent
+41,26070,15,15,2.7,Finance,Boston,Excellent
+41,18010,13,15,5.7,Marketing,Seattle,Below Average
+65,87097,14,13,5.3,Engineering,New York,Average
+41,19498,12,17,6.6,Sales,New York,Good
+48,25682,16,3,6.2,Marketing,Boston,Average
+46,25356,17,20,8.2,HR,Boston,Average
+42,56809,13,19,4.2,Sales,Boston,Below Average
+31,31336,13,9,7.1,Finance,San Francisco,Good
+44,67769,15,21,7.8,Marketing,Chicago,Average
+25,25932,13,0,9.8,Finance,Chicago,Excellent
+32,41751,14,7,6.3,Finance,New York,Good
+29,23916,20,6,7.5,Finance,San Francisco,Below Average
+35,106146,13,13,4.3,Engineering,Boston,Good
+62,20054,13,4,3.4,Finance,New York,Good
+22,42400,12,0,8.3,HR,San Francisco,Excellent
+43,49855,16,18,7.0,HR,Seattle,Average
+22,44662,13,0,8.8,Sales,San Francisco,Average
+29,33102,12,7,4.9,Finance,New York,Good
+48,34033,18,4,7.8,Finance,Chicago,Below Average
+35,37119,18,5,9.8,Marketing,Boston,Excellent
+22,33742,12,0,7.6,Engineering,Seattle,Good
+26,58802,12,4,7.4,Sales,San Francisco,Below Average
+43,109673,17,10,7.0,Finance,New York,Good
+26,27481,12,4,4.6,Marketing,New York,Good
+37,18308,16,0,9.0,Engineering,Boston,Good
+35,34747,12,4,6.1,Sales,New York,Average
+27,131907,17,5,7.8,Sales,New York,Excellent
+60,24298,12,2,4.7,Finance,Boston,Below Average
+42,82417,16,11,5.2,Sales,Seattle,Average
+22,84023,14,0,9.2,Marketing,Chicago,Excellent
+37,27534,12,2,6.5,Sales,Chicago,Average
+27,48266,13,5,9.2,HR,San Francisco,Good
+45,81977,16,16,6.9,Marketing,Seattle,Good
+25,30044,14,3,4.2,Engineering,San Francisco,Average
+33,32800,16,11,8.3,Engineering,Chicago,Below Average
+41,27150,20,0,6.1,Finance,Boston,Excellent
+45,21864,12,16,8.0,Finance,New York,Good
+22,26248,19,0,7.0,HR,Chicago,Good
+30,19693,14,8,4.7,Engineering,Seattle,Good
+29,36939,12,7,7.2,Engineering,Chicago,Good
+27,24711,12,5,10.0,Engineering,Seattle,Excellent
+56,40818,13,11,7.7,Engineering,Seattle,Average
+39,16681,17,0,6.9,Sales,Seattle,Good
+22,42849,14,0,8.6,Marketing,San Francisco,Excellent
+46,55092,19,12,7.3,Marketing,Boston,Average
+60,13401,12,14,7.3,HR,Chicago,Average
+47,43784,14,16,5.4,Sales,Boston,Good
+22,67092,12,0,7.4,Engineering,New York,Good
+29,19834,15,7,8.6,Engineering,Chicago,Average
+50,83808,17,5,5.7,Finance,Boston,Good
+26,44779,13,4,9.1,Finance,Boston,Good
+40,25527,12,17,6.9,HR,New York,Average
+44,35316,15,19,5.7,Engineering,Seattle,Excellent
+23,48009,15,1,8.5,HR,Chicago,Excellent
+34,37722,15,10,6.6,Sales,Chicago,Excellent
+22,47542,18,0,8.1,Marketing,New York,Excellent
+22,22917,12,0,6.6,Engineering,Seattle,Excellent
+31,39524,16,9,6.9,Sales,Chicago,Below Average
+22,17910,18,0,7.7,Engineering,Chicago,Good
+54,34351,12,5,7.4,Finance,Chicago,Excellent
+22,23110,15,0,4.0,HR,Seattle,Good
+29,25140,12,7,5.3,Finance,New York,Below Average
+36,67376,14,14,8.4,Marketing,Chicago,Good
+52,62671,15,9,6.8,Finance,Boston,Good
+22,49245,13,0,6.2,Engineering,Seattle,Average
+48,21032,12,15,5.0,Finance,San Francisco,Good
+35,31001,14,13,5.4,Engineering,New York,Good
+23,66605,12,1,4.0,Marketing,Boston,Good
+40,38982,12,18,6.8,Finance,Chicago,Good
+37,115805,16,15,6.1,HR,San Francisco,Good
+27,44207,12,5,5.6,HR,New York,Average
+35,39975,16,10,6.9,HR,Seattle,Good
+30,31114,15,8,7.5,Finance,San Francisco,Good
+36,38823,12,5,10.0,Finance,San Francisco,Excellent
+42,33649,12,10,4.7,Finance,Boston,Excellent
+54,51743,18,0,8.7,Engineering,New York,Good
+22,58591,12,0,8.5,Marketing,Boston,Below Average
+60,24514,13,1,5.8,HR,Boston,Good
+22,18664,15,0,7.3,Engineering,Chicago,Average
+33,14499,16,8,6.3,HR,Seattle,Good
+42,46816,13,9,7.3,Engineering,San Francisco,Excellent
+38,20916,12,6,9.3,Finance,New York,Excellent
+27,12376,18,5,7.9,HR,Seattle,Good
+32,44103,19,10,7.8,Finance,Seattle,Excellent
+29,126310,17,0,6.4,HR,New York,Excellent
+27,36205,14,5,4.8,Sales,Seattle,Average
+45,55229,12,12,6.7,Engineering,Chicago,Excellent
+39,37832,12,3,8.8,Sales,Seattle,Good
+26,34563,16,4,4.7,Engineering,Chicago,Good
+45,57499,15,20,5.4,Marketing,San Francisco,Good
+38,31409,18,4,7.2,HR,San Francisco,Good
+44,41510,16,3,5.5,Marketing,Boston,Good
+42,42652,12,17,5.8,Marketing,Chicago,Good
+25,26002,17,3,6.4,Engineering,San Francisco,Average
+28,59636,12,4,5.0,Sales,Seattle,Average
+43,33273,13,11,5.5,Finance,New York,Excellent
+42,24887,15,4,8.1,Engineering,New York,Excellent
+34,47489,20,12,5.0,Finance,Chicago,Average
+36,23173,20,14,4.6,Marketing,Boston,Good
+50,36830,16,13,6.1,Finance,Seattle,Good
+27,36150,13,5,8.1,Sales,Chicago,Good
+41,62501,16,19,6.7,Engineering,New York,Excellent
+32,46043,17,10,6.3,Sales,Chicago,Good
+32,35863,13,3,7.1,Sales,Seattle,Good
+48,54659,19,13,4.4,Engineering,San Francisco,Good
+44,72773,15,22,7.7,Sales,Seattle,Good
+44,47997,15,4,7.6,HR,San Francisco,Average
+50,36503,16,8,6.4,HR,San Francisco,Good
+35,18846,15,12,8.5,HR,San Francisco,Excellent
+43,21320,17,10,5.3,Finance,Chicago,Good
+31,31175,12,4,8.7,Sales,New York,Average
+38,26775,12,16,7.2,Engineering,Chicago,Average
+33,33074,12,11,6.5,Engineering,New York,Average
+36,37358,15,11,7.0,Finance,Seattle,Excellent
+42,47327,16,5,6.8,Engineering,Boston,Average
+25,35057,15,1,8.8,HR,Seattle,Average
+60,46316,19,12,5.4,Sales,Chicago,Excellent
+22,37505,14,0,5.9,Engineering,Chicago,Good
+22,13524,16,0,8.6,Engineering,New York,Good
+48,22704,12,10,6.1,Marketing,Chicago,Average
+44,33791,13,6,8.4,Marketing,San Francisco,Good
+42,19833,16,3,9.5,Marketing,Chicago,Good
+42,49019,17,15,6.4,Sales,New York,Below Average
+34,78071,13,12,8.0,HR,New York,Average
+24,66794,14,1,5.3,HR,San Francisco,Below Average
+35,32639,12,13,8.1,HR,New York,Below Average
+26,76524,13,4,7.3,Sales,Boston,Excellent
+46,39117,17,18,7.7,Sales,Seattle,Average
+33,30682,16,2,6.0,Marketing,Chicago,Good
+25,26723,16,2,4.5,Engineering,Boston,Average
+31,31218,14,9,7.8,Finance,Chicago,Good
+39,29908,14,13,3.9,Finance,Boston,Below Average
+28,39545,12,6,6.5,Engineering,Chicago,Average
+25,39351,16,3,8.4,Marketing,San Francisco,Average
+37,36370,15,9,7.3,Engineering,New York,Excellent
+37,45182,15,4,9.9,Engineering,New York,Excellent
+28,65862,12,6,8.5,Finance,San Francisco,Average
+29,58382,12,4,6.0,Marketing,Boston,Excellent
+37,17284,17,15,7.0,Sales,Seattle,Average
+22,10127,13,0,6.9,Finance,Boston,Excellent
+22,57939,12,0,4.6,Sales,New York,Average
+26,18334,16,4,5.6,Marketing,Seattle,Good
+32,32455,13,9,6.2,Engineering,Chicago,Average
+38,20230,17,7,3.9,HR,Seattle,Average
+52,14750,16,8,7.1,HR,Boston,Good
+45,47606,16,13,6.6,Marketing,San Francisco,Excellent
+33,53081,12,10,4.5,HR,Chicago,Excellent
+34,27221,18,6,7.6,Sales,Boston,Good
+22,9941,15,0,8.1,HR,Chicago,Good
+34,27636,13,10,7.3,Marketing,Seattle,Average
+31,44174,14,0,6.5,Marketing,New York,Good
+38,17336,12,13,7.9,Sales,Boston,Good
+25,39802,15,3,8.0,HR,San Francisco,Good
+41,36038,12,3,7.5,HR,Seattle,Excellent
+53,48515,12,0,5.8,Engineering,Boston,Good
+33,38553,12,0,7.4,Finance,San Francisco,Below Average
+39,22325,17,2,8.8,Marketing,Boston,Average
+43,66057,12,6,6.1,Engineering,Seattle,Good
+30,33548,19,8,10.0,Marketing,Boston,Good
+37,35823,12,7,6.2,Engineering,Chicago,Average
+35,22773,12,11,7.0,Finance,Seattle,Good
+36,29096,12,12,6.0,Engineering,Boston,Excellent
+25,23332,18,3,7.3,Marketing,New York,Excellent
+35,33307,14,10,4.4,HR,Boston,Good
+40,85464,12,3,6.2,Marketing,Chicago,Below Average
+52,18288,14,19,5.4,Sales,San Francisco,Average
+46,16207,16,21,7.2,Sales,San Francisco,Excellent
+60,75779,17,0,8.5,Sales,San Francisco,Excellent
+25,32706,18,3,8.0,Sales,New York,Average
+45,25989,13,8,3.4,Finance,Chicago,Average
+37,61080,12,4,10.0,HR,Seattle,Average
+61,26827,13,13,7.4,HR,San Francisco,Average
+25,90490,15,3,5.8,Marketing,Chicago,Excellent
+24,50968,12,2,7.2,Engineering,Boston,Average
+27,28454,12,5,7.3,Marketing,New York,Average
+22,106793,15,0,6.0,Marketing,Chicago,Good
+28,26826,14,6,7.3,Marketing,Chicago,Average
+25,52630,14,3,6.1,Marketing,Seattle,Good
+36,42177,12,7,6.4,HR,Chicago,Excellent
+39,69624,13,5,6.0,Engineering,Seattle,Good
+57,79281,12,10,4.9,Marketing,New York,Excellent
+46,36901,17,15,7.2,HR,New York,Good
+28,24916,17,6,7.9,Marketing,Boston,Good
+24,45706,12,1,7.8,Sales,Seattle,Good
+40,25877,12,5,8.2,Marketing,Seattle,Good
+22,99378,12,0,7.5,Marketing,San Francisco,Good
+56,38881,12,10,6.2,Finance,San Francisco,Excellent
+49,30252,14,22,8.3,Sales,Boston,Average
+29,39828,12,2,5.0,Engineering,New York,Good
+22,18516,12,0,5.6,Marketing,San Francisco,Good
+51,22341,12,19,5.6,Engineering,Chicago,Average
+33,66184,15,11,8.6,Sales,New York,Average
+49,26148,14,8,8.4,Marketing,Chicago,Average
+22,21515,12,0,7.7,Finance,Seattle,Good
+27,47492,15,5,8.6,HR,New York,Excellent
+35,65699,12,11,5.7,Finance,Boston,Average
+35,52024,13,9,7.5,Finance,Seattle,Good
+29,59755,19,7,6.8,HR,Seattle,Good
+42,24874,18,0,8.3,HR,Chicago,Excellent
+22,17838,12,0,6.8,HR,Seattle,Average
+33,76931,16,11,6.4,Marketing,San Francisco,Excellent
+36,30904,16,9,7.8,Engineering,New York,Below Average
+41,32034,12,19,8.3,Engineering,San Francisco,Average
+43,70551,16,6,6.0,HR,Chicago,Good
+22,47959,19,0,6.9,Finance,Chicago,Average
+22,45612,12,0,5.4,Sales,New York,Average
+50,107205,12,5,3.3,HR,Seattle,Average
+38,26324,17,7,7.3,Finance,Boston,Good
+26,57752,15,4,7.9,Finance,Chicago,Average
+53,37365,16,15,7.4,Marketing,New York,Good
+36,41535,15,11,4.1,Marketing,Boston,Below Average
+49,77982,15,2,6.5,Engineering,Seattle,Good
+35,46813,12,7,3.7,Engineering,Chicago,Good
+59,47531,17,6,9.1,Sales,New York,Average
+56,62084,18,10,5.4,Sales,New York,Average
+32,30258,13,10,8.9,Sales,New York,Good
+46,23870,14,13,8.4,Sales,Chicago,Excellent
+42,21538,12,0,5.6,Finance,Boston,Good
+51,13586,16,16,5.3,Finance,New York,Below Average
+23,101529,16,1,7.5,Engineering,Seattle,Average
+43,20918,14,18,5.7,Marketing,New York,Average
+47,32512,17,13,7.2,Marketing,Boston,Excellent
+22,31621,13,0,6.3,HR,Chicago,Good
+22,42349,16,0,4.3,Finance,New York,Average
+22,54604,12,0,3.7,Sales,New York,Average
+31,55839,14,9,7.3,Sales,Seattle,Excellent
+43,27131,13,9,6.2,HR,Seattle,Average
+53,33404,15,24,6.2,Marketing,New York,Good
+35,41826,13,13,8.0,Sales,New York,Excellent
+54,32069,14,13,8.8,Marketing,Seattle,Good
+22,81119,16,0,6.6,HR,Boston,Good
+22,46420,13,0,6.5,Marketing,San Francisco,Good
+34,52440,12,12,7.8,Marketing,San Francisco,Excellent
+39,50586,19,11,5.0,Marketing,New York,Excellent
+34,65299,18,6,7.3,Sales,Seattle,Average
+22,39755,12,0,7.8,Engineering,Chicago,Excellent
+33,18988,16,11,8.0,Finance,Chicago,Good
+22,44348,12,0,4.1,Marketing,San Francisco,Good
+43,26221,15,3,5.9,Marketing,Boston,Good
+39,27880,15,9,5.7,Marketing,San Francisco,Average
+23,48687,13,1,7.1,Engineering,New York,Good
+28,67449,12,6,7.7,HR,Boston,Average
+22,36703,12,0,9.2,Sales,Chicago,Average
+34,42379,12,7,6.3,Engineering,Seattle,Excellent
+46,85059,12,2,6.3,Marketing,Seattle,Excellent
+23,40961,14,1,8.7,Engineering,New York,Good
+41,133364,12,7,7.4,Engineering,San Francisco,Good
+28,48182,16,0,8.9,Engineering,New York,Average
+25,15057,18,3,7.4,HR,Seattle,Good
+33,52927,12,11,5.3,Finance,Chicago,Good
+22,43939,15,0,5.0,Sales,Seattle,Excellent
+28,69208,15,6,4.7,HR,Boston,Good
+22,50847,15,0,8.0,HR,Seattle,Good
+58,33886,14,20,8.8,Finance,Seattle,Good
+35,19689,16,13,9.8,HR,Boston,Good
+26,32711,15,4,8.3,Engineering,San Francisco,Excellent
+37,23735,12,15,8.7,Engineering,Seattle,Average
+33,27166,17,11,6.1,Marketing,New York,Average
+32,48741,17,2,5.3,HR,Seattle,Good
+42,83696,12,8,8.3,Marketing,New York,Good
+44,44237,14,11,7.6,Sales,Boston,Below Average
+28,19971,16,6,7.2,Engineering,Seattle,Good
+28,45356,13,6,7.6,Sales,Boston,Good
+31,66059,17,9,7.5,Finance,Boston,Excellent
+22,26771,20,0,8.9,Engineering,San Francisco,Average
+22,33961,12,0,8.9,Sales,Seattle,Excellent
+51,36583,12,4,7.8,Finance,New York,Below Average
+54,24527,15,6,8.3,Sales,New York,Average
+32,50218,16,2,7.8,Finance,Seattle,Average
+41,34184,13,16,6.3,Finance,San Francisco,Average
+38,44791,18,0,8.1,Engineering,San Francisco,Good
+65,23301,12,17,4.9,Marketing,San Francisco,Good
+48,29180,16,18,8.6,Finance,New York,Average
+33,52114,12,8,5.2,Finance,Boston,Below Average
+23,30139,19,0,7.4,Engineering,San Francisco,Good
+22,86118,20,0,5.7,Marketing,New York,Below Average
+37,29738,12,10,7.8,HR,New York,Good
+25,40633,12,3,6.9,HR,Boston,Good
+22,57889,17,0,4.6,Marketing,Seattle,Good
+27,17868,13,5,7.6,Sales,Seattle,Good
+22,15056,14,0,6.1,Engineering,San Francisco,Excellent
+55,16935,14,4,8.3,Marketing,San Francisco,Good
+45,68274,12,0,7.0,HR,Boston,Good
+34,27558,14,8,7.6,Finance,San Francisco,Good
+52,130496,12,9,5.6,HR,Boston,Good
+35,27388,13,13,6.1,Finance,New York,Below Average
+24,39826,18,2,6.3,Engineering,San Francisco,Good
+53,78515,12,13,8.3,Finance,New York,Good
+41,99016,16,19,9.5,Marketing,Chicago,Excellent
+22,101798,13,0,5.8,Finance,Boston,Excellent
+32,66448,13,10,8.6,Sales,Chicago,Average
+24,60598,16,2,3.7,Marketing,San Francisco,Good
+22,48837,15,0,5.2,Engineering,New York,Average
+46,53593,16,17,5.6,Marketing,San Francisco,Excellent
+57,27567,17,6,5.0,Sales,Chicago,Good
+22,24122,13,0,4.6,Engineering,San Francisco,Good
+41,36254,12,10,7.6,HR,Seattle,Good
+27,33353,12,5,6.7,Sales,Chicago,Excellent
+29,28951,12,2,7.6,Engineering,San Francisco,Excellent
+27,51441,20,5,8.0,Finance,New York,Good
+24,58550,18,2,7.4,Marketing,San Francisco,Excellent
+35,37956,12,13,8.0,Engineering,New York,Below Average
+25,76021,12,3,6.9,Marketing,Seattle,Good
+38,20520,15,16,5.2,Finance,San Francisco,Excellent
+34,32963,16,5,8.6,Engineering,Seattle,Excellent
+32,25376,16,10,6.1,HR,Chicago,Good
+24,14281,13,0,5.6,Sales,New York,Excellent
+28,34844,14,6,6.7,Engineering,Chicago,Average
+44,34170,15,13,5.6,Finance,New York,Below Average
+41,77398,14,5,6.4,Engineering,Seattle,Good
+23,49781,12,1,7.5,Marketing,Boston,Good
+36,21761,13,14,7.5,Engineering,San Francisco,Excellent
+44,91770,12,0,5.7,HR,Seattle,Average
+22,66870,15,0,6.3,Engineering,New York,Good
+41,48583,20,0,8.6,Sales,New York,Good
+27,32427,15,4,7.7,Engineering,New York,Good
+41,22477,13,19,10.0,Marketing,New York,Average
+25,30148,17,3,8.8,Engineering,San Francisco,Good
+22,62590,15,0,8.7,HR,Chicago,Excellent
+22,93180,15,0,4.9,Finance,Boston,Average
+35,78560,16,13,8.1,Engineering,San Francisco,Good
+38,28440,20,0,6.9,Engineering,New York,Average
+24,20747,12,2,6.2,Sales,San Francisco,Excellent
+42,38965,15,19,7.3,HR,Seattle,Average
+22,14999,12,0,8.4,Finance,New York,Average
+34,42684,16,9,7.8,Marketing,Boston,Excellent
+22,33731,12,0,5.7,Engineering,New York,Average
+27,28766,13,5,8.1,Finance,Boston,Good
+35,16360,13,13,6.0,Marketing,Boston,Below Average
+24,46948,17,2,7.3,HR,Chicago,Excellent
+30,27823,17,5,6.5,HR,Chicago,Average
+47,20232,12,10,6.7,Finance,San Francisco,Good
+28,8637,14,6,8.1,Marketing,San Francisco,Below Average
+45,35819,12,12,5.4,HR,Boston,Good
+22,88091,12,0,9.9,Finance,New York,Below Average
+41,83335,13,15,4.3,HR,Seattle,Below Average
+52,28895,13,4,6.1,HR,Seattle,Good
+22,26873,20,0,7.6,HR,New York,Average
+25,45907,15,3,7.9,Sales,New York,Below Average
+41,22044,12,14,6.8,Marketing,Chicago,Good
+32,42230,12,10,6.9,Finance,Seattle,Good
+39,53265,17,3,7.6,Finance,Boston,Good
+27,67068,20,5,6.7,Marketing,San Francisco,Good
+36,34541,12,7,9.1,Marketing,Chicago,Excellent
+33,32799,12,1,8.3,Marketing,Seattle,Good
+49,23412,20,12,8.3,Marketing,New York,Good
+38,24018,15,16,5.6,Engineering,Seattle,Good
+39,32427,12,0,6.9,Finance,Boston,Excellent
+30,43637,16,8,6.5,Engineering,Chicago,Average
+29,57342,12,7,5.5,HR,New York,Average
+29,24304,14,7,7.5,HR,Boston,Excellent
+39,76599,15,9,6.2,Finance,San Francisco,Average
+29,31711,17,2,8.0,HR,Chicago,Average
+38,35929,12,11,5.4,Marketing,Boston,Below Average
+59,24994,14,5,9.6,Engineering,Boston,Excellent
+45,10806,12,0,5.7,Marketing,New York,Good
+31,56501,15,9,7.3,HR,San Francisco,Below Average
+49,52492,12,16,8.2,Engineering,Boston,Below Average
+30,31550,13,8,6.1,Marketing,Chicago,Average
+22,37552,12,0,8.3,Finance,Boston,Average
+22,47003,16,0,5.2,Marketing,Seattle,Excellent
+22,16626,17,0,9.2,HR,Chicago,Good
+30,27874,13,8,7.0,Engineering,Chicago,Good
+35,54021,14,8,6.1,Finance,Boston,Excellent
+55,19396,12,18,6.6,Engineering,New York,Average
+38,42056,13,12,8.2,Finance,Chicago,Excellent
+32,18429,14,10,6.1,Engineering,Seattle,Good
+44,45853,20,2,5.9,HR,New York,Below Average
+22,35674,12,0,6.7,Finance,New York,Excellent
+37,16194,18,5,5.2,Sales,New York,Below Average
+44,65014,17,6,9.7,Engineering,Chicago,Below Average
+22,25152,15,0,6.2,Engineering,New York,Good
+48,24218,19,4,8.2,Marketing,Boston,Excellent
+39,40146,15,17,7.3,Finance,New York,Good
+30,64493,15,8,5.5,Sales,Seattle,Good
+42,21852,14,20,7.0,HR,San Francisco,Good
+62,37452,18,3,8.2,Marketing,Seattle,Good
+37,44999,17,10,6.7,Sales,Chicago,Below Average
+37,51356,12,2,8.8,Finance,New York,Excellent
+29,39664,12,6,8.5,Sales,New York,Average
+24,30226,13,2,8.4,Engineering,Boston,Excellent
+44,24009,12,17,6.3,Engineering,New York,Good
+24,37913,14,2,5.4,Marketing,Seattle,Below Average
+35,21246,18,13,6.1,Finance,Chicago,Good
+29,8428,13,7,7.3,Finance,San Francisco,Excellent
+40,45174,14,18,7.8,Sales,New York,Average
+39,57066,14,1,3.7,Marketing,San Francisco,Average
+47,11142,17,18,7.0,Finance,New York,Average
+28,21919,12,6,7.2,Engineering,Chicago,Good
+31,49492,12,4,6.6,Sales,Seattle,Good
+23,101594,15,1,8.9,HR,Chicago,Below Average
+29,36695,18,7,7.6,Engineering,San Francisco,Below Average
+39,25235,13,9,9.0,Marketing,New York,Good
+44,33141,12,5,6.7,Finance,San Francisco,Average
+23,72217,16,1,8.4,Engineering,Seattle,Good
+45,26291,12,22,9.5,HR,Chicago,Good
+51,24352,12,10,9.0,HR,San Francisco,Excellent
+39,28527,12,15,5.4,Marketing,San Francisco,Good
+57,22546,13,5,6.6,Engineering,Seattle,Good
+25,38612,12,3,6.5,Sales,New York,Excellent
+22,81825,12,0,7.7,Engineering,San Francisco,Good
+22,42682,17,0,8.0,HR,Seattle,Average
+52,32010,18,8,5.7,Marketing,New York,Average
+42,31385,16,10,7.1,Marketing,New York,Average
+34,16620,12,11,4.0,Sales,Chicago,Below Average
+38,56475,13,9,9.2,Marketing,Seattle,Excellent
+22,34929,14,0,6.2,Marketing,New York,Good
+64,33181,16,14,7.1,Marketing,Chicago,Average
+36,179253,16,14,6.5,Marketing,Boston,Good
+36,42166,12,4,8.7,Marketing,Seattle,Good
+43,24936,14,8,2.7,HR,Boston,Excellent
+40,29343,15,17,7.0,Engineering,New York,Average
+37,64487,18,15,6.8,Finance,Seattle,Good
+25,38431,16,2,6.3,Marketing,Chicago,Average
+40,17691,16,12,9.6,Finance,New York,Good
+57,57504,14,0,5.7,Finance,Seattle,Average
+51,26001,18,10,8.2,HR,Seattle,Average
+54,92655,15,21,7.5,Marketing,Boston,Average
+28,62319,12,4,8.9,Finance,New York,Good
+23,29037,18,1,6.0,Marketing,Chicago,Good
+33,68906,16,11,5.9,Sales,Chicago,Average
+35,37568,13,1,8.6,Sales,New York,Good
+48,55624,13,6,7.6,Sales,New York,Good
+22,46275,15,0,4.7,Finance,San Francisco,Excellent
+53,23785,15,6,6.2,Sales,Boston,Below Average
+33,26323,15,9,7.6,HR,New York,Excellent
+29,60777,15,7,8.3,HR,New York,Average
+22,30718,19,0,6.0,Finance,San Francisco,Good
+22,29678,17,0,2.6,Marketing,San Francisco,Good
+44,22526,15,8,7.8,Engineering,Seattle,Average
+35,44882,17,12,5.2,Marketing,Chicago,Excellent
+22,101850,12,0,4.0,Marketing,Boston,Good
+22,21295,15,0,2.8,Marketing,Seattle,Average
+30,36757,19,7,8.2,Marketing,New York,Average
+55,73578,13,9,7.2,Engineering,San Francisco,Excellent
+31,34897,12,4,6.7,Sales,Chicago,Average
+22,45532,12,0,9.1,Marketing,Seattle,Average
+32,21349,12,5,8.0,HR,Chicago,Average
+31,44988,12,3,9.4,Finance,San Francisco,Good
+22,33071,13,0,4.9,Finance,Seattle,Good
+34,59448,12,11,6.9,HR,Seattle,Below Average
+32,65755,14,10,4.6,Marketing,Chicago,Average
+43,132558,17,7,6.7,Engineering,San Francisco,Good
+57,48524,12,12,6.6,Sales,New York,Good
+48,42740,19,13,7.9,Finance,Seattle,Good
+31,40022,16,9,7.1,Sales,New York,Good
+22,30437,17,0,7.9,Engineering,San Francisco,Good
+65,43012,12,11,8.1,Finance,Seattle,Good
+35,31328,17,12,10.0,Sales,Seattle,Average
+35,39506,12,10,6.5,Engineering,New York,Excellent
+34,70178,17,0,5.6,Sales,Boston,Average
+37,21954,15,11,7.4,Marketing,New York,Excellent
+33,64211,16,11,5.8,Engineering,New York,Good
+28,70161,12,6,9.2,Sales,Boston,Excellent
+28,34233,12,6,6.6,Marketing,San Francisco,Good
+34,12570,16,12,6.2,Marketing,San Francisco,Average
+28,26798,12,6,6.3,Engineering,Seattle,Average
+26,69459,15,4,8.1,HR,Chicago,Good
+36,35902,12,2,6.8,Finance,Chicago,Good
+31,22034,17,9,6.0,Engineering,Seattle,Good
+53,28215,12,14,9.5,Marketing,Chicago,Average
+22,55287,16,0,5.7,Marketing,New York,Average
+48,47732,16,12,7.1,Engineering,New York,Good
+49,32226,12,16,8.0,HR,Boston,Average
+22,30229,16,0,4.6,Finance,Boston,Average
+30,29855,15,3,7.7,Sales,Seattle,Excellent
+30,22897,12,8,5.4,Engineering,Seattle,Good
+22,81445,12,0,8.2,Finance,Seattle,Below Average
+25,30910,12,3,5.6,Finance,New York,Average
+22,66741,15,0,8.0,Marketing,Chicago,Good
+56,77703,12,9,8.7,Sales,Seattle,Good
+46,59823,14,17,8.3,Engineering,Seattle,Good
+50,29266,13,9,7.4,Marketing,New York,Good
+43,44438,16,3,6.7,Marketing,New York,Average
+22,35878,13,0,6.1,HR,New York,Good
+28,23112,13,6,9.2,Finance,Chicago,Average
+40,42709,16,17,6.0,Engineering,Seattle,Average
+22,20140,15,0,5.4,Engineering,San Francisco,Excellent
+43,65764,15,5,8.0,Engineering,San Francisco,Good
+32,28787,15,10,5.8,Marketing,Seattle,Good
+30,40158,12,8,5.6,HR,Seattle,Average
+43,41841,16,18,4.8,Sales,Seattle,Good
+40,31905,16,9,6.3,Marketing,Seattle,Average
+30,48695,12,8,6.9,Sales,Chicago,Average
+48,28639,13,15,7.4,HR,San Francisco,Good
+22,56142,14,0,8.4,Finance,Boston,Below Average
+42,18527,14,16,7.8,Engineering,San Francisco,Below Average
+42,38684,15,15,6.7,Sales,San Francisco,Excellent
+31,95746,18,8,6.7,Marketing,New York,Good
+38,22022,17,7,7.8,Sales,Seattle,Below Average
+22,25877,12,0,8.9,Finance,Seattle,Below Average
+46,46955,16,16,7.2,Engineering,Seattle,Excellent
+32,39727,18,9,6.3,Sales,New York,Excellent
+28,43274,15,6,5.5,Finance,Chicago,Excellent
+47,46378,17,19,4.8,Marketing,Chicago,Below Average
+26,49879,20,4,8.0,HR,Boston,Excellent
+22,63249,17,0,7.9,Marketing,Chicago,Good
+22,44574,15,0,7.9,Engineering,Chicago,Average
+42,32188,17,12,6.8,Marketing,Seattle,Excellent
+22,50832,14,0,9.1,Marketing,San Francisco,Average
+56,93895,14,18,6.3,Marketing,Chicago,Good
+22,33985,13,0,8.4,Marketing,Chicago,Average
+55,22308,19,10,6.9,Engineering,New York,Good
+37,63167,12,1,6.1,Finance,Boston,Average
+33,34194,19,2,7.9,Sales,New York,Average
+28,12254,15,6,7.6,HR,Seattle,Good
+39,55476,12,0,7.5,Sales,San Francisco,Excellent
+34,27787,15,12,7.1,Sales,Boston,Good
+48,34708,12,9,6.9,HR,New York,Good
+36,42872,16,14,10.0,Engineering,Chicago,Average
+36,39944,17,14,8.8,HR,Chicago,Average
+30,51778,12,8,8.1,Engineering,Boston,Good
+34,29209,14,9,7.2,Sales,Chicago,Average
+38,46936,20,16,8.5,Engineering,New York,Average
+22,31895,12,0,7.8,Finance,New York,Average
+22,52543,12,0,7.0,HR,Chicago,Good
+43,49398,18,0,6.5,Finance,Chicago,Good
+37,22749,20,6,6.9,Sales,Seattle,Good
+32,62504,14,10,2.2,HR,San Francisco,Good
+35,27778,17,13,7.3,Sales,Boston,Good
+39,54395,18,16,6.3,Finance,New York,Good
+28,43636,12,3,9.4,Sales,Boston,Excellent
+25,91043,13,0,7.0,HR,Seattle,Average
+37,32476,18,15,5.2,HR,New York,Good
+23,30495,19,1,6.9,Sales,Seattle,Excellent
+39,35964,16,0,5.4,HR,Seattle,Good
+22,31207,12,0,7.7,HR,Chicago,Good
+47,54174,20,15,7.4,Sales,Boston,Good
+40,16185,12,9,8.4,Finance,Boston,Good
+38,21443,13,7,5.8,HR,Chicago,Good
+46,21292,15,9,7.1,HR,Boston,Good
+54,58404,19,8,5.0,HR,Chicago,Good
+47,85417,17,2,8.1,HR,New York,Excellent
+22,34467,15,0,7.8,Sales,Seattle,Average
+22,33375,15,0,7.7,Finance,Seattle,Good
+27,37610,14,5,7.0,Finance,Boston,Good
+35,64921,16,11,7.6,Engineering,San Francisco,Excellent
+41,22841,12,4,9.4,HR,Seattle,Good
+26,40912,13,4,6.6,HR,Chicago,Good
+37,59136,15,0,7.2,Engineering,San Francisco,Good
+25,46655,12,3,5.4,Finance,San Francisco,Average
+27,39926,15,5,5.7,Marketing,Seattle,Excellent
+22,59905,13,0,7.1,Marketing,Seattle,Good
+23,9399,19,1,8.7,Finance,Seattle,Average
+22,50967,19,0,6.6,HR,Chicago,Below Average
+23,26185,13,1,6.6,Marketing,San Francisco,Excellent
+47,14540,14,7,6.4,Sales,Boston,Good
+23,46891,14,1,6.2,Sales,Chicago,Good
+65,72173,13,0,7.4,Engineering,New York,Excellent
+40,33903,15,11,4.8,Finance,Seattle,Good
+37,58479,12,15,8.9,Finance,San Francisco,Excellent
+24,81319,12,2,6.0,Marketing,Chicago,Average
+43,70084,16,10,8.1,HR,New York,Good
+28,82452,16,6,5.1,Finance,Chicago,Excellent
+36,52631,12,10,8.0,Marketing,Chicago,Excellent
+65,37711,17,5,8.0,Marketing,Boston,Average
+33,16301,12,11,7.6,Finance,Boston,Excellent
+48,32111,15,11,5.5,Marketing,Chicago,Average
+26,23822,16,4,7.4,Engineering,New York,Good
+34,107524,14,4,5.2,Engineering,San Francisco,Good
+56,33258,15,18,6.6,Finance,San Francisco,Good
+27,38622,12,5,8.5,HR,Seattle,Excellent
+56,47845,13,7,8.2,Engineering,Seattle,Good
+43,37115,13,16,7.0,Engineering,San Francisco,Excellent
+28,84755,12,6,5.5,Finance,Chicago,Good
+42,26600,13,5,8.0,Sales,Chicago,Average
+46,40026,12,5,7.0,Marketing,Boston,Good
+42,25053,13,0,3.5,Engineering,Boston,Excellent
+22,18769,13,0,8.2,Sales,Seattle,Good
+26,26745,13,0,7.0,HR,San Francisco,Average
+32,35649,13,3,8.8,Sales,Chicago,Below Average
+34,29300,14,0,5.4,Finance,San Francisco,Good
+42,25688,15,9,2.2,HR,New York,Good
+37,17976,17,9,7.4,HR,San Francisco,Good
+22,34837,12,0,7.4,Sales,New York,Below Average
+39,17113,12,4,4.5,Finance,Boston,Average
+42,53105,12,3,5.5,Engineering,Boston,Good
+41,37843,13,13,10.0,Sales,Seattle,Good
+47,17522,13,7,6.5,Engineering,San Francisco,Good
+45,31113,12,12,8.1,Sales,San Francisco,Good
+40,24932,12,5,6.0,Engineering,New York,Average
+34,42599,13,11,3.9,Sales,Boston,Good
+22,70985,15,0,6.7,HR,New York,Excellent
+40,14220,16,14,6.6,Marketing,Boston,Average
+37,38465,12,8,6.4,HR,New York,Average
+38,33521,13,12,6.8,Engineering,Boston,Good
+22,50800,12,0,7.4,Finance,New York,Average
+22,40400,14,0,6.8,HR,Boston,Good
+47,24934,12,8,5.1,Marketing,New York,Average
+34,30960,16,9,7.7,Engineering,San Francisco,Average
+43,24391,12,11,4.1,HR,Seattle,Good
+35,62193,13,4,3.9,Sales,New York,Average
+35,36704,15,4,8.1,Finance,Seattle,Average
+46,93957,15,2,7.8,Engineering,San Francisco,Good
+28,35230,20,0,6.9,HR,San Francisco,Good
+36,25483,15,3,4.9,Engineering,Boston,Average
+29,17037,12,7,5.9,Sales,Seattle,Good
+29,14741,14,5,6.6,Marketing,Chicago,Good
+31,16447,12,9,4.6,HR,Boston,Average
+37,41504,14,10,5.9,Engineering,Seattle,Average
+29,46833,12,0,8.0,Engineering,New York,Good
+50,16471,17,14,9.1,Engineering,New York,Good
+24,56812,12,2,6.4,Marketing,San Francisco,Good
+32,28523,14,4,8.1,Engineering,Chicago,Good
+29,39081,12,7,4.1,Finance,New York,Excellent
+52,81316,19,5,8.0,Finance,Seattle,Average
+37,56864,13,11,5.8,Engineering,Seattle,Good
+47,31752,19,2,7.5,Finance,New York,Good
+22,23257,16,0,6.6,HR,Seattle,Good
+38,12383,15,8,9.0,Finance,Seattle,Below Average
+45,25347,15,9,5.7,Engineering,San Francisco,Good
+35,32677,15,8,7.9,Sales,Chicago,Excellent
+47,22168,12,3,6.6,HR,San Francisco,Excellent
+28,34008,13,6,6.8,Marketing,Chicago,Good
+51,37738,17,12,6.7,Engineering,Seattle,Good
+62,32453,14,10,5.7,Marketing,Chicago,Good
+30,26238,12,8,7.0,Sales,Seattle,Good
+29,39510,14,6,6.9,Marketing,Seattle,Excellent
+52,45295,19,17,7.4,Engineering,San Francisco,Good
+53,21053,18,3,7.1,Engineering,San Francisco,Good
+28,73531,14,6,8.2,Sales,Boston,Excellent
+29,34568,17,7,8.4,Engineering,New York,Excellent
+31,36659,13,9,5.4,Sales,Boston,Excellent
+22,51746,12,0,8.3,Sales,Boston,Excellent
+23,40806,12,1,5.2,Engineering,Chicago,Average
+22,58487,19,0,7.9,Finance,Seattle,Excellent
+25,41921,13,1,7.9,Sales,Seattle,Good
+34,26736,13,4,4.1,Engineering,Seattle,Excellent
+37,43510,13,8,7.1,Finance,New York,Below Average
+53,20499,20,17,6.3,Sales,Chicago,Average
+23,38341,19,1,5.9,Finance,Chicago,Good
+46,35717,20,4,9.0,HR,Seattle,Good
+32,32726,14,8,6.0,HR,Boston,Good
+34,34054,15,6,5.8,Finance,New York,Good
+43,14172,12,6,7.1,Sales,Boston,Excellent
+22,27601,18,0,8.0,Engineering,San Francisco,Average
+39,38041,12,2,6.8,Marketing,Chicago,Good
+36,39337,15,14,8.7,Engineering,Chicago,Average
+40,21723,12,15,7.8,Marketing,Boston,Excellent
+38,68381,12,16,3.7,Marketing,New York,Average
+64,23550,12,7,6.2,Sales,Chicago,Average
+27,58966,12,5,6.2,Finance,Boston,Excellent
+28,44963,12,1,7.7,Engineering,New York,Good
+27,26288,12,5,3.1,Finance,Boston,Excellent
+28,88225,17,6,10.0,HR,New York,Good
+27,19993,12,5,7.8,Sales,Seattle,Good
+49,57502,15,3,7.2,Sales,New York,Good
+52,59891,18,8,8.8,HR,San Francisco,Good
+28,25969,12,6,10.0,Engineering,Seattle,Below Average
+25,72855,12,2,8.3,HR,Boston,Excellent
+40,32047,13,14,8.4,Engineering,Seattle,Below Average
+28,41954,18,6,7.2,Marketing,Seattle,Good
+42,41363,15,9,6.8,Sales,Boston,Average
+37,33956,12,7,6.3,Engineering,Boston,Good
+22,54469,15,0,5.8,Finance,San Francisco,Excellent
+53,54000,12,10,6.0,Finance,Boston,Average
+56,15149,16,9,5.0,Sales,Chicago,Good
+27,69714,15,5,6.9,HR,Chicago,Average
+30,15815,13,6,4.5,HR,San Francisco,Good
+38,60856,12,12,7.3,Engineering,New York,Good
+39,63790,12,17,6.9,HR,New York,Good
+42,21047,16,11,7.2,Sales,Chicago,Average
+59,29572,18,16,6.2,Engineering,Boston,Excellent
+32,20892,12,2,10.0,Marketing,San Francisco,Average
+25,32615,15,3,9.0,HR,New York,Average
+22,31131,12,0,5.1,HR,New York,Excellent
+26,53628,12,1,7.3,Engineering,Seattle,Excellent
+34,69923,14,6,6.1,Finance,Chicago,Average
+56,72972,12,17,5.5,HR,Boston,Good
+28,27416,12,6,5.0,Sales,San Francisco,Good
+37,32708,12,11,7.6,HR,New York,Excellent
+34,15650,15,1,6.0,Marketing,Seattle,Good
+49,24271,13,9,8.5,HR,Chicago,Excellent
+65,58831,12,12,8.5,Finance,Chicago,Good
+28,81453,12,6,9.1,HR,San Francisco,Average
+29,19591,12,0,5.7,Engineering,New York,Good
+47,27004,15,5,7.7,HR,San Francisco,Good
+43,35839,12,10,7.9,Finance,San Francisco,Below Average
+57,41776,13,13,6.3,Engineering,Seattle,Average
+42,24226,12,0,5.8,Sales,Chicago,Average
+30,44892,18,8,9.4,Engineering,Boston,Good
+42,28654,13,11,7.3,Marketing,Chicago,Average
+48,36054,15,15,8.0,Engineering,Chicago,Excellent
+44,47721,14,14,5.8,Sales,Seattle,Excellent
+41,36432,12,13,5.2,HR,Boston,Good
+47,29196,16,5,6.1,Engineering,New York,Good
+49,34378,15,0,6.8,Engineering,Boston,Average
+51,34745,16,8,5.4,Engineering,New York,Good
+42,30181,20,16,7.0,Engineering,Boston,Average
+32,31907,12,10,4.5,Sales,San Francisco,Average
+36,80766,19,14,5.3,Finance,Boston,Good
+49,48072,13,13,8.0,Finance,Seattle,Good
+25,31327,15,3,7.9,Engineering,New York,Good
+39,51455,14,7,6.4,Sales,Chicago,Good
+30,30732,13,8,5.5,Sales,Seattle,Excellent
+35,65287,12,13,5.5,Engineering,New York,Below Average
+50,43687,15,4,6.4,Marketing,New York,Excellent
+37,34418,12,15,8.0,Engineering,Chicago,Excellent
+35,45426,16,8,8.4,Marketing,San Francisco,Average
+22,16556,13,0,6.3,Engineering,Seattle,Good
+43,20673,12,2,5.3,Marketing,Chicago,Average
+42,19991,13,14,7.4,Marketing,Chicago,Good
+60,39006,18,6,5.8,Engineering,San Francisco,Good
+31,86358,12,2,6.2,Marketing,Seattle,Good
+37,110818,15,11,9.0,HR,Chicago,Good
+37,49962,12,15,8.2,Finance,San Francisco,Good
+53,46649,16,5,7.2,Sales,Seattle,Average
+33,14756,16,1,5.1,Marketing,Boston,Good
+38,27685,20,9,7.3,Marketing,New York,Below Average
+42,24492,13,9,8.6,Sales,San Francisco,Excellent
+37,26624,16,13,6.4,Marketing,New York,Good
+29,33387,14,7,9.0,Sales,Boston,Good
+37,28679,18,10,8.9,Engineering,Chicago,Below Average
+47,13498,12,21,9.5,HR,Chicago,Excellent
+22,52783,16,0,7.5,HR,Seattle,Good
+36,21239,13,8,7.9,Finance,San Francisco,Average
+26,40930,14,0,9.1,Marketing,San Francisco,Good
+49,102440,14,8,7.7,Finance,Seattle,Average
+22,22932,15,0,6.2,Engineering,New York,Excellent
+28,10248,14,6,6.3,HR,Chicago,Average
+39,31476,15,13,7.4,Engineering,Chicago,Below Average
+53,62974,19,3,5.1,Engineering,San Francisco,Average
+34,96681,17,11,6.8,Marketing,San Francisco,Good
+28,19638,17,6,8.6,Engineering,Seattle,Excellent
+57,46553,13,19,3.7,HR,Boston,Below Average
+22,28777,12,0,9.3,Finance,New York,Good
+22,34441,17,0,8.7,HR,Boston,Excellent
+40,136239,17,10,6.3,Marketing,Boston,Average
+28,17128,18,6,7.8,HR,San Francisco,Good
+22,41227,12,0,7.0,Sales,San Francisco,Excellent
+43,45882,13,2,8.8,Finance,San Francisco,Good
+37,62498,12,8,8.5,Sales,Boston,Excellent
+28,38138,13,5,4.9,Sales,New York,Good
+22,42362,17,0,7.9,Marketing,San Francisco,Average
+45,29857,13,17,6.7,Engineering,Chicago,Good
+42,41546,16,6,7.1,Sales,New York,Average
+33,30589,13,0,5.9,HR,Chicago,Average
+57,49552,15,8,9.6,Engineering,New York,Average
+22,30187,12,0,8.6,HR,San Francisco,Excellent
+22,43850,14,0,5.9,HR,Seattle,Average
+26,35788,12,4,5.0,Engineering,San Francisco,Good
+34,63769,13,8,6.4,Engineering,Boston,Good
+37,35394,12,2,7.7,HR,Boston,Average
+32,14965,18,10,7.4,Marketing,New York,Good
+39,68251,16,5,8.9,Finance,Boston,Below Average
+22,23089,15,0,8.2,Finance,San Francisco,Excellent
+52,26189,19,13,8.5,Marketing,Chicago,Average
+34,26961,12,7,7.5,Engineering,San Francisco,Excellent
+48,72201,19,6,4.9,HR,New York,Below Average
+39,12483,17,9,6.7,Finance,Boston,Excellent
+40,174359,13,9,8.6,HR,Chicago,Excellent
+41,61576,17,17,6.9,Marketing,Seattle,Good
+40,40603,12,11,7.8,HR,Chicago,Good
+42,35332,12,6,6.5,Marketing,Chicago,Good
+50,41888,12,21,5.5,Engineering,San Francisco,Good
+37,47125,12,10,6.8,Marketing,Seattle,Good
+43,50141,12,15,7.5,Marketing,New York,Excellent
+33,47944,18,6,6.0,Finance,New York,Good
+52,37979,13,12,6.6,HR,Chicago,Average
+26,32903,15,4,5.6,Finance,Chicago,Average
+56,33670,12,0,8.7,Sales,Boston,Average
+34,32943,12,12,6.6,Marketing,Seattle,Average
+22,64015,15,0,9.2,Sales,Chicago,Good
+36,48863,12,8,9.3,Finance,Boston,Excellent
+26,8348,14,3,6.9,HR,Seattle,Good
+45,50410,12,12,5.5,Finance,New York,Average
+27,40029,20,5,3.9,HR,Boston,Below Average
+29,35977,17,7,4.8,HR,Seattle,Good
+22,29903,14,0,4.9,Engineering,Boston,Excellent
+29,63707,18,7,9.1,Marketing,Chicago,Excellent
+22,58323,12,0,7.2,Finance,San Francisco,Good
+22,24675,16,0,7.6,HR,New York,Good
+44,44512,15,4,3.7,Finance,Chicago,Excellent
+44,22340,15,18,5.2,Finance,Chicago,Below Average
+40,18218,18,18,8.3,HR,Seattle,Good
+23,26546,16,1,7.4,Sales,Boston,Below Average
+34,55893,15,3,6.8,Marketing,New York,Average
+34,58487,12,11,7.8,Marketing,Chicago,Average
+22,46936,12,0,9.5,Engineering,Seattle,Average
+53,52184,14,13,6.7,Engineering,New York,Average
+45,47008,14,7,7.1,Engineering,Boston,Average
+32,26350,12,10,7.3,Marketing,Chicago,Average
+35,45069,20,5,10.0,Sales,Chicago,Good
+37,54187,19,0,3.9,Marketing,Chicago,Below Average
+22,52952,16,0,8.0,Marketing,New York,Average
+32,65805,14,0,6.8,Marketing,New York,Average
+26,51748,13,4,7.9,Marketing,New York,Average
+22,43292,12,0,6.0,Sales,New York,Good
+31,62011,14,9,6.9,Engineering,Seattle,Excellent
+56,35837,15,0,8.1,Finance,San Francisco,Good
+42,23366,12,8,10.0,Engineering,Seattle,Good
+28,33472,15,6,8.2,Engineering,Chicago,Average
+41,25022,14,12,5.7,Finance,Seattle,Good
